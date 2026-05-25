@@ -1,0 +1,16 @@
+name = "NuclearFuelScenario"
+uuid = "5cf0dc8c-c435-4441-86e5-66980d1241bb"
+version = "0.1.0"
+authors = ["GKrivtchik <guillaume.krivtchik@gmail.com>"]
+
+[deps]
+DataFrames = "a93c6f00-e57d-5684-b7b6-d8193f3e46c0"
+
+[compat]
+DataFrames = "1.7.0"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
