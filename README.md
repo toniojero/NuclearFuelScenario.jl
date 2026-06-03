@@ -79,3 +79,8 @@ julia> first(power, 5)
 The current depletion formalism is intentionally a placeholder:
 `DummyDepletionModel` leaves fresh fuel composition on the `Fuel` itself and
 returns `DUMMY_COMPO` for spent and cooled compositions.
+
+## License
+
+NuclearFuelScenario.jl is available under the MIT License. See [LICENSE](LICENSE)
+for details.
