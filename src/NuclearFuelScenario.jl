@@ -20,6 +20,7 @@ export fabricate_fuel!, update_enrichment!
 export separative_work
 export unat_consumption
 export convert_to_yearly
+export discharged_fuel, spent_fuel_storage
 
 include("constants.jl")
 include("yearly.jl")
@@ -33,6 +34,7 @@ include("reactortype.jl")
 include("reactor.jl")
 include("fleet.jl")
 
+include("spent_fuel.jl")
 include("stock.jl")
 include("enrichment.jl")
 include("fabrication.jl")
